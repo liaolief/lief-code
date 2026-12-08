@@ -2,7 +2,7 @@
 # Installs the Lief.code CLI from a GitHub Release archive. Needs only sh, tar,
 # sha256sum or shasum, and curl or wget; no Node, npm, or compiler.
 #
-#   curl -fsSL https://raw.githubusercontent.com/LIAlia111/lief-code/main/scripts/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/liaolief/lief-code/main/scripts/install.sh | sh
 #
 # Environment:
 #   LIEF_CHANNEL           release train to follow: stable, nightly, or preview
@@ -17,7 +17,7 @@
 # instead of fetching the release again.
 set -eu
 
-repo="LIAlia111/lief-code"
+repo="liaolief/lief-code"
 base_url="${LIEF_RELEASE_BASE_URL:-https://github.com/${repo}/releases/download}"
 lief_home="${LIEF_HOME:-$HOME/.lief}"
 case "$lief_home" in

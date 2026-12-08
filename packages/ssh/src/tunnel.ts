@@ -546,7 +546,7 @@ if ! lief_runtime_ready; then
     elif command -v wget >/dev/null 2>&1; then wget -q --timeout=30 --tries=1 "$1" -O "$2"
     else printf 'Remote host needs curl or wget to download %s.\\n' "$LIEF_ARCHIVE" >&2; exit 1
     fi || {
-      printf 'Could not download lief %s from %s. If this host cannot reach it, install lief %s on it with https://raw.githubusercontent.com/LIAlia111/lief-code/main/scripts/install.sh (LIEF_VERSION=%s; LIEF_RELEASE_BASE_URL selects a mirror).\\n' "$LIEF_ARCHIVE_VERSION" "$1" "$LIEF_ARCHIVE_VERSION" "$LIEF_ARCHIVE_VERSION" >&2
+      printf 'Could not download lief %s from %s. If this host cannot reach it, install lief %s on it with https://raw.githubusercontent.com/liaolief/lief-code/main/scripts/install.sh (LIEF_VERSION=%s; LIEF_RELEASE_BASE_URL selects a mirror).\\n' "$LIEF_ARCHIVE_VERSION" "$1" "$LIEF_ARCHIVE_VERSION" "$LIEF_ARCHIVE_VERSION" >&2
       exit 1
     }
   }

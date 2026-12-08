@@ -20,7 +20,7 @@ needed.
 On Windows, clone with Git's long-path support enabled:
 
 ```powershell
-git clone -c core.longpaths=true https://github.com/LIAlia111/lief-code.git
+git clone -c core.longpaths=true https://github.com/liaolief/lief-code.git
 ```
 
 This saves the setting in the new clone before checkout, without changing your global Git settings.

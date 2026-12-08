@@ -6,7 +6,7 @@
 
 **汇聚你信赖的编码智能体，在自己的机器上握紧代码、凭证与工作台的控制权。**
 
-[![版本](https://img.shields.io/badge/版本-v0.1.11-111111?style=flat-square)](https://github.com/LIAlia111/lief-code/releases)
+[![版本](https://img.shields.io/badge/版本-v0.1.11-111111?style=flat-square)](https://github.com/liaolief/lief-code/releases)
 [![协议: MIT](https://img.shields.io/badge/协议-MIT-111111?style=flat-square)](LICENSE)
 [![平台](https://img.shields.io/badge/平台-Windows%20桌面端%20%2B%20本地%20Web-111111?style=flat-square)](docs/user/install.md)
 [![本地优先](https://img.shields.io/badge/架构-本地优先%20%7C%20零产品遥测-111111?style=flat-square)](docs/user/telemetry.md)
@@ -130,7 +130,7 @@ Lief.code 直接接入你本机或远端主机上的编码智能体 CLI（自带
 
 Windows 是 Lief.code 的实测主力平台。
 
-1. 前往 [GitHub Releases](https://github.com/LIAlia111/lief-code/releases) 下载安装包 **`Lief.code-0.1.11-x64.exe`**。
+1. 前往 [GitHub Releases](https://github.com/liaolief/lief-code/releases) 下载安装包 **`Lief.code-0.1.11-x64.exe`**。
 2. 运行安装程序（默认按当前用户安装至 `%LOCALAPPDATA%\Programs\lief`，无需管理员权限）。
 3. 打开 **设置 → 智能体提供方** 启用你已安装的智能体 CLI，或在 **设置 → 共享与访问** 中绑定 WSL 发行版。
 
@@ -181,7 +181,7 @@ vp run dist:desktop:win:x64
 
 ## 开源协议与致谢
 
-本项目由 **[Lief](https://github.com/LIAlia111)** 维护，基于 **[MIT License](LICENSE)** 开源发布。
+本项目由 **[Lief](https://github.com/liaolief)** 维护，基于 **[MIT License](LICENSE)** 开源发布。
 
 部分代码源自 **T3 Code**（MIT），见 [licenses/UPSTREAM-T3CODE.txt](licenses/UPSTREAM-T3CODE.txt)。
 

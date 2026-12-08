@@ -2527,7 +2527,7 @@ export function resolveDesktopRuntimeDependencies(
 export const resolveGitHubPublishConfig = Effect.fn("resolveGitHubPublishConfig")(function* (
   updateChannel: "latest" | "nightly",
 ) {
-  const owner = "LIAlia111";
+  const owner = "liaolief";
   const repo = "lief-code";
 
   return {
@@ -2749,7 +2749,7 @@ export const createBuildConfig = Effect.fn("createBuildConfig")(function* (
       icon: "icons",
       category: "Development",
       synopsis: "Desktop GUI for coding agents",
-      maintainer: "Lief <LIAlia111@users.noreply.github.com>",
+      maintainer: "Lief <liaolief@users.noreply.github.com>",
       protocols: [
         {
           name: "Lief.code",
@@ -3764,10 +3764,10 @@ const buildDesktopArtifactUnlocked = Effect.fn("buildDesktopArtifactUnlocked")(f
     description:
       "Lief.code is an open-source desktop app for coding agents. Work with your existing agent subscriptions, review code changes, and run commands in your projects. Connect from desktop or web to continue working remotely.",
     license: "MIT",
-    homepage: "https://github.com/LIAlia111/lief-code",
+    homepage: "https://github.com/liaolief/lief-code",
     author: "Lief",
-    repository: { type: "git", url: "https://github.com/LIAlia111/lief-code" },
-    bugs: { url: "https://github.com/LIAlia111/lief-code/issues" },
+    repository: { type: "git", url: "https://github.com/liaolief/lief-code" },
+    bugs: { url: "https://github.com/liaolief/lief-code/issues" },
     main: "apps/desktop/dist-electron/boot.cjs",
     build: yield* createBuildConfig(
       options.platform,

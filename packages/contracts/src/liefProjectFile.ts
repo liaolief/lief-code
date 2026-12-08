@@ -149,7 +149,7 @@ export const LiefProjectFile = Schema.Struct({
 }).annotate({
   title: "Lief project file",
   description:
-    "Checked-in project configuration for Lief.code (lief.json at the repository root). See https://github.com/LIAlia111/lief-code for documentation.",
+    "Checked-in project configuration for Lief.code (lief.json at the repository root). See https://github.com/liaolief/lief-code for documentation.",
 });
 export type LiefProjectFile = typeof LiefProjectFile.Type;
 

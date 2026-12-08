@@ -93,7 +93,7 @@ describe("parseLiefRelease", () => {
     expect(release.tag).toBe("v1.2.2");
     expect(release.asset).toEqual({
       name: "Lief.code-1.2.2-arm64.zip",
-      url: "https://github.com/LIAlia111/lief-code/releases/download/v1.2.2/Lief.code-1.2.2-arm64.zip",
+      url: "https://github.com/liaolief/lief-code/releases/download/v1.2.2/Lief.code-1.2.2-arm64.zip",
       size: 236887017,
       sha256: DIGEST,
     });

@@ -100,10 +100,10 @@ describe("desktop update UI helpers", () => {
     "falls back to the default repository for an invalid configured repository: %s",
     (repository) => {
       expect(getDesktopUpdateReleaseHistoryUrl(repository)).toBe(
-        "https://github.com/LIAlia111/lief-code/releases",
+        "https://github.com/liaolief/lief-code/releases",
       );
       expect(getDesktopUpdateReleaseUrl("1.2.3", repository)).toBe(
-        "https://github.com/LIAlia111/lief-code/releases/tag/v1.2.3",
+        "https://github.com/liaolief/lief-code/releases/tag/v1.2.3",
       );
     },
   );

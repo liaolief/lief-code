@@ -6,7 +6,7 @@
 
 **Run the coding agents you trust. Keep control of your code, credentials, and workspace on your own machine.**
 
-[![Release](https://img.shields.io/badge/release-v0.1.11-111111?style=flat-square)](https://github.com/LIAlia111/lief-code/releases)
+[![Release](https://img.shields.io/badge/release-v0.1.11-111111?style=flat-square)](https://github.com/liaolief/lief-code/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20Desktop%20%2B%20Local%20Web-111111?style=flat-square)](docs/user/install.md)
 [![Local-First](https://img.shields.io/badge/architecture-Local--First%20%7C%20Zero%20Product%20Telemetry-111111?style=flat-square)](docs/user/telemetry.md)
@@ -135,7 +135,7 @@ Lief.code wraps the provider CLIs you already run and brings them into one coher
 
 Windows is the tested primary platform.
 
-1. Download **`Lief.code-0.1.11-x64.exe`** from [GitHub Releases](https://github.com/LIAlia111/lief-code/releases).
+1. Download **`Lief.code-0.1.11-x64.exe`** from [GitHub Releases](https://github.com/liaolief/lief-code/releases).
 2. Run the per-user installer (installs under `%LOCALAPPDATA%\Programs\lief`).
 3. Open **Settings → Providers** to enable the coding agent CLIs you already use, or configure a WSL distro under **Settings → Sharing & access**.
 
@@ -186,7 +186,7 @@ vp run dist:desktop:win:x64
 
 ## License & Acknowledgments
 
-Maintained by **[Lief](https://github.com/LIAlia111)** and released under the **[MIT License](LICENSE)**.
+Maintained by **[Lief](https://github.com/liaolief)** and released under the **[MIT License](LICENSE)**.
 
 Portions of the code originate from **T3 Code** (MIT); see [licenses/UPSTREAM-T3CODE.txt](licenses/UPSTREAM-T3CODE.txt).
 

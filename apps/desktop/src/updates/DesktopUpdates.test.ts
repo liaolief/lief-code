@@ -50,7 +50,7 @@ const releaseFeed = (...versions: ReadonlyArray<string>) =>
     `<feed xmlns="http://www.w3.org/2005/Atom">${versions
       .map(
         (version) =>
-          `<entry><link rel="alternate" type="text/html" href="https://github.com/LIAlia111/lief-code/releases/tag/v${version}"/><title>${releaseTitle(version)}</title><content type="html">&lt;ul&gt;&lt;li&gt;${version} change&lt;/li&gt;&lt;/ul&gt;</content></entry>`,
+          `<entry><link rel="alternate" type="text/html" href="https://github.com/liaolief/lief-code/releases/tag/v${version}"/><title>${releaseTitle(version)}</title><content type="html">&lt;ul&gt;&lt;li&gt;${version} change&lt;/li&gt;&lt;/ul&gt;</content></entry>`,
       )
       .join("")}</feed>`,
   );
@@ -1548,7 +1548,7 @@ describe("DesktopUpdates feed ownership", () => {
 
   it.effect("keeps updates on for this fork's own feed", () =>
     Effect.gen(function* () {
-      const result = yield* configured("provider: github\nowner: LIAlia111\nrepo: lief-code\n");
+      const result = yield* configured("provider: github\nowner: liaolief\nrepo: lief-code\n");
       assert.equal(result.state.status, "idle");
       assert.isTrue(result.canInstallUpdates);
     }),

@@ -78,7 +78,7 @@ async function download(url, file) {
 async function install(dir, key) {
   const archive = `lief-${version}-${key}.${process.platform === "win32" ? "zip" : "tar.gz"}`;
   const base = (
-    process.env.LIEF_RELEASE_BASE_URL || "https://github.com/LIAlia111/lief-code/releases/download"
+    process.env.LIEF_RELEASE_BASE_URL || "https://github.com/liaolief/lief-code/releases/download"
   ).replace(/\/+$/, "");
   const sums = await (await get(`${base}/v${version}/SHA256SUMS`)).text();
   const expected = /^([0-9a-f]{64})\s+\*?(.+)$/im;
@@ -179,7 +179,7 @@ async function main() {
   if (!SUPPORTED.includes(key)) {
     throw new Error(
       `no Lief.code CLI build is available for ${key} (supported: ${SUPPORTED.join(", ")}).\n` +
-        "The desktop app is at https://github.com/LIAlia111/lief-code/releases",
+        "The desktop app is at https://github.com/liaolief/lief-code/releases",
     );
   }
   const dir = path.join(liefHome(), "runtime", "versions", version);

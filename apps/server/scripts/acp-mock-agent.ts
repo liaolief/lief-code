@@ -1388,7 +1388,7 @@ const program = Effect.gen(function* () {
                 sources: [
                   { type: "url", url: "https://example.test" },
                   { type: "url", url: "https://example.test" },
-                  { type: "url", url: "https://github.com/LIAlia111/lief-code" },
+                  { type: "url", url: "https://github.com/liaolief/lief-code" },
                 ],
               },
               id: "grok-web-search",

@@ -5,8 +5,8 @@ import { initializeI18n } from "../i18n/initializeI18n";
 import { m, setActiveLocale } from "../i18n/messages";
 
 const FALLBACK_TRIAGE_COMMAND = "npx lief-code triage";
-const DOWNLOAD_URL = "https://github.com/LIAlia111/lief-code/releases";
-const ISSUE_URL = "https://github.com/LIAlia111/lief-code/issues/new";
+const DOWNLOAD_URL = "https://github.com/liaolief/lief-code/releases";
+const ISSUE_URL = "https://github.com/liaolief/lief-code/issues/new";
 const LAST_FAILURE_KEY = "lief:boot-failed-at";
 const REPEAT_FAILURE_MS = 5 * 60_000;
 const MAX_CAUSES = 3;

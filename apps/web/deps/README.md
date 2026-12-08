@@ -1,4 +1,4 @@
-The Words tarball comes from the [`fork/lief-words` branch](https://github.com/LIAlia111/pierre/tree/fork/lief-words) of our fork of [pierrecomputer/pierre](https://github.com/pierrecomputer/pierre). Its `lief-fork.json` records the source commit and the upstream base. The fork adds opt-in options, all off by default so default output stays byte-identical to upstream:
+The Words tarball comes from the [`fork/lief-words` branch](https://github.com/liaolief/pierre/tree/fork/lief-words) of our fork of [pierrecomputer/pierre](https://github.com/pierrecomputer/pierre). Its `lief-fork.json` records the source commit and the upstream base. The fork adds opt-in options, all off by default so default output stays byte-identical to upstream:
 
 - `singleTilde: false`: only `~~` strikes.
 - `windowsPaths`: backslashes in Windows drive paths stay.
