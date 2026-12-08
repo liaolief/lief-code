@@ -9,7 +9,7 @@ import {
 
 it("offers to file issues in the Lief.code repository", () => {
   assert.include(TRIAGE_PLAYBOOK, "let the user choose: fix it now, file an issue, both, or");
-  assert.include(TRIAGE_PLAYBOOK, "After approval, use GitHub Issues for LIAlia111/lief-code.");
+  assert.include(TRIAGE_PLAYBOOK, "After approval, use GitHub Issues for liaolief/lief-code.");
   assert.notInclude(TRIAGE_PLAYBOOK, ".github/ISSUE_TEMPLATE");
 });
 

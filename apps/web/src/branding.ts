@@ -34,5 +34,5 @@ export function appDisplayName(): string {
   return formatAppDisplayName({ baseName: appBaseName(), stageLabel: APP_STAGE_LABEL });
 }
 export const APP_VERSION = import.meta.env.APP_VERSION || "0.0.0";
-export const PROJECT_URL = "https://github.com/LIAlia111/lief-code";
+export const PROJECT_URL = "https://github.com/liaolief/lief-code";
 export const DESKTOP_DOWNLOAD_URL = `${PROJECT_URL}/releases`;

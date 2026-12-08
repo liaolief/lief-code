@@ -539,7 +539,7 @@ it.layer(NodeServices.layer)("build-desktop-artifact", (it) => {
       assert.deepStrictEqual(release.publish, [
         {
           provider: "github",
-          owner: "LIAlia111",
+          owner: "liaolief",
           repo: "lief-code",
           private: true,
           releaseType: "release",
@@ -548,7 +548,7 @@ it.layer(NodeServices.layer)("build-desktop-artifact", (it) => {
     }).pipe(
       Effect.provide(
         ConfigProvider.layer(
-          ConfigProvider.fromEnv({ env: { GITHUB_REPOSITORY: "LIAlia111/lief-code" } }),
+          ConfigProvider.fromEnv({ env: { GITHUB_REPOSITORY: "liaolief/lief-code" } }),
         ),
       ),
     ),
@@ -586,7 +586,7 @@ it.layer(NodeServices.layer)("build-desktop-artifact", (it) => {
     }).pipe(
       Effect.provide(
         ConfigProvider.layer(
-          ConfigProvider.fromEnv({ env: { GITHUB_REPOSITORY: "LIAlia111/lief-code" } }),
+          ConfigProvider.fromEnv({ env: { GITHUB_REPOSITORY: "liaolief/lief-code" } }),
         ),
       ),
     ),
@@ -1639,7 +1639,7 @@ it.layer(NodeServices.layer)("build-desktop-artifact", (it) => {
     );
     assert.match(
       entitlements,
-      /<key>keychain-access-groups<\/key>\s*<array>\s*<string>ABC1234567\.com\.LIAlia111\.lief\.webauthn<\/string>\s*<\/array>/u,
+      /<key>keychain-access-groups<\/key>\s*<array>\s*<string>ABC1234567\.com\.liaolief\.lief\.webauthn<\/string>\s*<\/array>/u,
     );
     assert.match(
       entitlements,
@@ -1925,7 +1925,7 @@ it.effect("uses the Lief.code repository for desktop updates", () =>
   Effect.gen(function* () {
     assert.deepEqual(yield* resolveGitHubPublishConfig("latest"), {
       provider: "github",
-      owner: "LIAlia111",
+      owner: "liaolief",
       repo: "lief-code",
       private: true,
       releaseType: "release",

@@ -1,15 +1,15 @@
 {
   "name": "lief-code",
   "version": "0.1.11",
-  "homepage": "https://github.com/LIAlia111/lief-code",
+  "homepage": "https://github.com/liaolief/lief-code",
   "bugs": {
-    "url": "https://github.com/LIAlia111/lief-code/issues"
+    "url": "https://github.com/liaolief/lief-code/issues"
   },
   "license": "MIT",
   "author": "Lief",
   "repository": {
     "type": "git",
-    "url": "https://github.com/LIAlia111/lief-code",
+    "url": "https://github.com/liaolief/lief-code",
     "directory": "apps/server"
   },
   "bin": {

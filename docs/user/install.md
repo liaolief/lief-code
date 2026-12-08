@@ -4,7 +4,7 @@ Lief.code is a local Windows desktop app. Windows is the tested platform. Downlo
 
 ## Download for Windows
 
-Download the `.exe` installer from [GitHub Releases](https://github.com/LIAlia111/lief-code/releases) and run it. The per-user installer installs under `%LOCALAPPDATA%\Programs\lief`. The release page contains the published installer and any update metadata attached to that release.
+Download the `.exe` installer from [GitHub Releases](https://github.com/liaolief/lief-code/releases) and run it. The per-user installer installs under `%LOCALAPPDATA%\Programs\lief`. The release page contains the published installer and any update metadata attached to that release.
 
 ## Build from source
 

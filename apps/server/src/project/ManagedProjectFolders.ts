@@ -199,7 +199,7 @@ function namedProjectReadme(name: string): string {
     "",
     `# ${name}`,
     "",
-    "Created in [Lief.code](https://github.com/LIAlia111/lief-code).",
+    "Created in [Lief.code](https://github.com/liaolief/lief-code).",
     "",
   ].join("\n");
 }

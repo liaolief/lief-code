@@ -24,7 +24,7 @@ test(
 
     await screen.getByRole("button", "Add project").tap();
     await screen.getByText("Git URL").tap();
-    await screen.getByRole("combobox").fill("https://github.com/LIAlia111/lief-code.git");
+    await screen.getByRole("combobox").fill("https://github.com/liaolief/lief-code.git");
     const submit = screen.getByRole("button", "Continue (Enter)");
     await expect(submit).toBeEnabled();
 

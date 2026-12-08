@@ -98,9 +98,9 @@ export const make = Effect.gen(function* () {
       applicationVersion: environment.appVersion,
       version: Option.getOrElse(commitHash, () => "unknown"),
       copyright: "Copyright (c) 2026 Lief",
-      credits: "Lief\nhttps://github.com/LIAlia111/lief-code",
+      credits: "Lief\nhttps://github.com/liaolief/lief-code",
       authors: ["Lief"],
-      website: "https://github.com/LIAlia111/lief-code",
+      website: "https://github.com/liaolief/lief-code",
     });
 
     if (environment.platform === "win32") {

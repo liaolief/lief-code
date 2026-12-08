@@ -144,7 +144,7 @@ An empty database is a bad test. Seed your worktree's `.lief` with a copy of rea
 ## Pull requests
 
 - Never make a PR unless the maintainer explicitly asks you to do so.
-- The forge for this repo is GitHub: `https://github.com/LIAlia111/lief-code`.
+- The forge for this repo is GitHub: `https://github.com/liaolief/lief-code`.
 - Conventional commit titles, plain language: `fix(web): new threads no longer spike CPU`.
 - Body: the problem in a sentence or two, then how you fixed it.
 - UI changes need before/after images. Motion or timing needs a short video.

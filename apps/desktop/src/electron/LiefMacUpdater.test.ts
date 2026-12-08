@@ -210,7 +210,7 @@ describe("LiefMacUpdater check", () => {
       const exit = yield* fixture.run(fixture.service.checkForUpdates);
       expect(Exit.isSuccess(exit)).toBe(true);
       expect(fixture.fetches).toEqual([
-        "https://api.github.com/repos/LIAlia111/lief-code/releases/latest",
+        "https://api.github.com/repos/liaolief/lief-code/releases/latest",
       ]);
       expect(fixture.events.map((event) => event.name)).toEqual([
         "checking-for-update",
@@ -269,7 +269,7 @@ describe("LiefMacUpdater download", () => {
       expect(Exit.isSuccess(exit)).toBe(true);
 
       expect(fixture.fetches[1]).toBe(
-        "https://github.com/LIAlia111/lief-code/releases/download/v1.2.2/Lief.code-1.2.2-arm64.zip",
+        "https://github.com/liaolief/lief-code/releases/download/v1.2.2/Lief.code-1.2.2-arm64.zip",
       );
       const progress = fixture.events.filter((event) => event.name === "download-progress");
       expect(progress.length).toBe(2);

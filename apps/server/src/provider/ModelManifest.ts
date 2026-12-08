@@ -22,7 +22,7 @@ import {
 import * as ModelCatalog from "@lief/provider-core/server/ModelCatalog";
 
 const MODEL_MANIFEST_URL =
-  "https://raw.githubusercontent.com/LIAlia111/lief-code/main/apps/server/src/provider/model-manifest.json";
+  "https://raw.githubusercontent.com/liaolief/lief-code/main/apps/server/src/provider/model-manifest.json";
 
 const MANIFEST_TTL_MS = 60 * 60 * 1000;
 

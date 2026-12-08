@@ -7,13 +7,13 @@
  * @module liefUpdate
  */
 /* oxlint-disable lief/no-low-value-comments -- The owner asked for this TODO; no tracking issue exists yet. */
-// TODO(windows): electron-updater with a `github` provider for LIAlia111/lief-code can
+// TODO(windows): electron-updater with a `github` provider for liaolief/lief-code can
 // serve Windows NSIS builds once they publish latest.yml; Windows and Linux are unchanged until then.
 /* oxlint-enable lief/no-low-value-comments */
 import * as NodeCrypto from "node:crypto";
 import * as NodeFS from "node:fs";
 
-const LIEF_REPOSITORY = "LIAlia111/lief-code";
+const LIEF_REPOSITORY = "liaolief/lief-code";
 export const LIEF_LATEST_RELEASE_API = `https://api.github.com/repos/${LIEF_REPOSITORY}/releases/latest`;
 export const LIEF_BUILD_INFO_FILE = "lief-build.json";
 

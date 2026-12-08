@@ -2507,7 +2507,7 @@ export function AboutSettingsPanel() {
         )}
         <SettingsRow
           title={gt("Author")}
-          description="Lief · LIAlia111"
+          description="Lief · liaolief"
           control={
             <Button
               render={<a href={PROJECT_URL} target="_blank" rel="noreferrer noopener" />}

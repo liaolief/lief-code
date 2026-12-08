@@ -1,14 +1,14 @@
 {
   "name": "@lief/provider-kiro",
   "private": true,
-  "homepage": "https://github.com/LIAlia111/lief-code",
+  "homepage": "https://github.com/liaolief/lief-code",
   "bugs": {
-    "url": "https://github.com/LIAlia111/lief-code/issues"
+    "url": "https://github.com/liaolief/lief-code/issues"
   },
   "author": "Lief",
   "repository": {
     "type": "git",
-    "url": "https://github.com/LIAlia111/lief-code",
+    "url": "https://github.com/liaolief/lief-code",
     "directory": "packages/provider-kiro"
   },
   "type": "module",

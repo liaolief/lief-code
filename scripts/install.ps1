@@ -1,7 +1,7 @@
 # Installs the Lief.code CLI from a GitHub Release archive on Windows. Needs
 # only PowerShell 5.1+; no Node, npm, or compiler.
 #
-#   irm https://raw.githubusercontent.com/LIAlia111/lief-code/main/scripts/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/liaolief/lief-code/main/scripts/install.ps1 | iex
 #
 # Environment:
 #   LIEF_CHANNEL           release train to follow: stable, nightly, or preview
@@ -16,7 +16,7 @@
 $ErrorActionPreference = "Stop"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$repo = "LIAlia111/lief-code"
+$repo = "liaolief/lief-code"
 $baseUrl = if ($env:LIEF_RELEASE_BASE_URL) { $env:LIEF_RELEASE_BASE_URL.TrimEnd("/") } else { "https://github.com/$repo/releases/download" }
 $liefHome = if ($env:LIEF_HOME) { $env:LIEF_HOME } else { Join-Path $HOME ".lief" }
 $binDir = if ($env:LIEF_INSTALL_BIN_DIR) { $env:LIEF_INSTALL_BIN_DIR } else { Join-Path $HOME ".local\bin" }

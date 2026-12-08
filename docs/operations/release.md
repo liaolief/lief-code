@@ -43,8 +43,8 @@ Most builds should leave these unset. In particular, reuse and untrusted-bundle 
 
 ## Publish manually
 
-1. Open [Releases](https://github.com/LIAlia111/lief-code/releases) for `LIAlia111/lief-code` and create a release for the version being shipped.
+1. Open [Releases](https://github.com/liaolief/lief-code/releases) for `liaolief/lief-code` and create a release for the version being shipped.
 2. Upload the `.exe` from `release/`. If the build produced channel metadata such as `latest.yml` (stable) or `nightly.yml` (nightly), and `.blockmap` files, attach those files from the same output directory too.
 3. Publish the release and confirm the expected files are listed on its release page.
 
-The desktop updater is configured at build time to use GitHub Releases for `LIAlia111/lief-code`. The build command itself passes `--publish never`; it does not upload files or create a release. A manually published installer can be downloaded from Releases. In-app update availability depends on the corresponding updater metadata and blockmap assets being present in the release; inspect the generated `release/` files before publishing.
+The desktop updater is configured at build time to use GitHub Releases for `liaolief/lief-code`. The build command itself passes `--publish never`; it does not upload files or create a release. A manually published installer can be downloaded from Releases. In-app update availability depends on the corresponding updater metadata and blockmap assets being present in the release; inspect the generated `release/` files before publishing.
